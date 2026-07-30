@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Easy English — AI-Powered IELTS Prep & Practice</title>
+  <meta name="description" content="Stop memorizing. Start using. Easy English is an AI-powered English learning & IELTS preparation app for real fluency and higher band scores. Pre-register now!">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <div class="brand-icon">
+          <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Easy English</span>
+          <span class="brand-by">by Cordialsoft</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#ai-engine">AI Coach</a>
+        <a href="#roadmap">Live Progress</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#early-access" class="btn btn-primary btn-glow">Get Early Access</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-bg-glow"></div>
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="badge pulse-badge">
+            <span class="pulse-dot"></span>
+            <span>IN ACTIVE DEVELOPMENT • LAUNCHING SOON</span>
+          </div>
+          <h1 class="hero-title">
+            Stop Memorizing.<br>
+            <span class="text-gradient">Start Using.</span>
+          </h1>
+          <p class="hero-subtitle">
+            An AI-powered, mobile-first English & IELTS learning platform designed for real improvement through targeted practice, personalized analytics, and smart feedback.
+          </p>
+
+          <!-- Pre-register Form -->
+          <form id="hero-register-form" class="early-access-form">
+            <div class="input-group">
+              <i class="fa-regular fa-envelope input-icon"></i>
+              <input type="email" id="hero-email" placeholder="Enter your email address..." required>
+              <button type="submit" class="btn btn-primary">
+                Join Waitlist <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+            <p class="form-reassurance"><i class="fa-solid fa-shield-halved"></i> Join 1,200+ early learners in Uzbekistan & worldwide.</p>
+          </form>
+        </div>
+
+        <!-- Hero Graphic Mockup -->
+        <div class="hero-preview">
+          <div class="glass-card phone-mockup">
+            <div class="phone-header">
+              <span class="speaker-pill"></span>
+              <span class="camera-dot"></span>
+            </div>
+            <div class="phone-screen">
+              <div class="screen-app-bar">
+                <div>
+                  <span class="app-greeting">Welcome back, Learner! 👋</span>
+                  <div class="app-subtitle">Target: IELTS Band 7.5</div>
+                </div>
+                <div class="streak-badge"><i class="fa-solid fa-fire"></i> 14 Days</div>
+              </div>
+
+              <!-- AI Score Card Widget -->
+              <div class="widget ai-score-widget">
+                <div class="widget-header">
+                  <span><i class="fa-solid fa-wand-magic-sparkles"></i> Latest Speaking Evaluation</span>
+                  <span class="band-tag">Band 7.5</span>
+                </div>
+                <div class="score-grid">
+                  <div class="score-box">
+                    <span class="score-val">7.5</span>
+                    <span class="score-lbl">Fluency</span>
+                  </div>
+                  <div class="score-box">
+                    <span class="score-val">8.0</span>
+                    <span class="score-lbl">Lexical</span>
+                  </div>
+                  <div class="score-box">
+                    <span class="score-val">7.0</span>
+                    <span class="score-lbl">Grammar</span>
+                  </div>
+                  <div class="score-box">
+                    <span class="score-val">7.5</span>
+                    <span class="score-lbl">Pronunciation</span>
+                  </div>
+                </div>
+                <div class="ai-feedback-snippet">
+                  <i class="fa-solid fa-quote-left"></i> Great usage of complex sentence structures! Work on minimizing hesitation pauses during Part 2.
+                </div>
+              </div>
+
+              <!-- Today's Roadmap Widget -->
+              <div class="widget roadmap-widget">
+                <div class="widget-title">Today's Practice Goal</div>
+                <div class="task-item completed">
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>Task 2 Essay Vocabulary Drill</span>
+                  <span class="task-time">+150 XP</span>
+                </div>
+                <div class="task-item active">
+                  <i class="fa-solid fa-circle-play"></i>
+                  <span>IELTS Speaking Part 2 Mock</span>
+                  <span class="task-time">8 mins</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Banner -->
+    <section class="stats-banner">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <div class="stat-num">Band 8.0+</div>
+          <div class="stat-label">AI Evaluator Target Precision</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">10,000+</div>
+          <div class="stat-label">Contextual Practice Items</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">4 Skills</div>
+          <div class="stat-label">Speaking, Writing, Reading, Listening</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Encouraging AI Feedback</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Philosophy Section -->
+    <section class="philosophy-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">OUR PHILOSOPHY</span>
+          <h2>Practice Over Memorization</h2>
+          <p>Most apps trap you in superficial streak games. Easy English focuses on genuine language production and long-term retention.</p>
+        </div>
+
+        <div class="comparison-grid">
+          <div class="comp-card traditional">
+            <div class="comp-header">
+              <i class="fa-solid fa-xmark-circle icon-bad"></i>
+              <h3>Traditional English Apps</h3>
+            </div>
+            <ul>
+              <li><i class="fa-solid fa-xmark"></i> Isolated word lists with no real context</li>
+              <li><i class="fa-solid fa-xmark"></i> Superficial games that don't prepare for real exams</li>
+              <li><i class="fa-solid fa-xmark"></i> Standardized reading aloud instead of original speaking</li>
+              <li><i class="fa-solid fa-xmark"></i> Discouraging score penalties and shaming</li>
+            </ul>
+          </div>
+
+          <div class="comp-card easy-english-card glass-card highlight-border">
+            <div class="comp-header">
+              <i class="fa-solid fa-circle-check icon-good"></i>
+              <h3>Easy English Approach</h3>
+            </div>
+            <ul>
+              <li><i class="fa-solid fa-check"></i> Contextual Word Bank with collocations & idioms</li>
+              <li><i class="fa-solid fa-check"></i> Real IELTS Task 1 & 2 AI writing evaluations</li>
+              <li><i class="fa-solid fa-check"></i> Original speech generation evaluated for fluency & grammar</li>
+              <li><i class="fa-solid fa-check"></i> Always encouraging AI coach that tracks mistake trends over time</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Feature Explorer Section -->
+    <section id="features" class="features-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">POWERFUL FEATURES</span>
+          <h2>Everything You Need to Succeed</h2>
+          <p>From foundational grammar roadmaps to full-length IELTS mock exams.</p>
+        </div>
+
+        <!-- Feature Tabs -->
+        <div class="tabs-nav">
+          <button class="tab-btn active" data-tab="ai-speaking">
+            <i class="fa-solid fa-microphone"></i> AI Speaking Evaluation
+          </button>
+          <button class="tab-btn" data-tab="ai-writing">
+            <i class="fa-solid fa-pen-nib"></i> Writing Task 1 & 2
+          </button>
+          <button class="tab-btn" data-tab="word-bank">
+            <i class="fa-solid fa-book-bookmark"></i> Contextual Word Bank
+          </button>
+          <button class="tab-btn" data-tab="mock-exam">
+            <i class="fa-solid fa-graduation-cap"></i> IELTS Mock Exams
+          </button>
+        </div>
+
+        <!-- Tab Contents -->
+        <div class="tab-content-wrapper">
+          <!-- Tab 1: AI Speaking -->
+          <div class="tab-pane active" id="tab-ai-speaking">
+            <div class="pane-grid">
+              <div class="pane-text">
+                <h3>Real-Time AI Speaking Assessment</h3>
+                <p>Speak naturally on real IELTS Part 1, 2, and 3 topics. Our AI evaluates your original spoken English—not just reading aloud.</p>
+                <div class="feature-bullets">
+                  <div class="bullet-item">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <div>
+                      <strong>Fluency & Coherence</strong>
+                      <span>Detect hesitation, self-correction, and discourse markers.</span>
+                    </div>
+                  </div>
+                  <div class="bullet-item">
+                    <i class="fa-solid fa-spell-check"></i>
+                    <div>
+                      <strong>Grammar Trend Tracking</strong>
+                      <span>Tracks tense mistakes and sentence complexity over time.</span>
+                    </div>
+                  </div>
+                  <div class="bullet-item">
+                    <i class="fa-solid fa-bullhorn"></i>
+                    <div>
+                      <strong>Pronunciation Analysis</strong>
+                      <span>Highlights mispronounced words with native audio references.</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="pane-visual glass-card">
+                <div class="demo-speaking-card">
+                  <div class="mic-wave-box">
+                    <div class="pulse-ring"></div>
+                    <i class="fa-solid fa-microphone mic-icon"></i>
+                  </div>
+                  <div class="speaking-prompt">"Describe a book that influenced your decision making..."</div>
+                  <div class="transcript-box">
+                    <span class="tag">AI Transcript Analysis</span>
+                    <p>"I would like to talk about <mark class="hl-good">Atomic Habits</mark>, which <mark class="hl-fix">have had</mark> a profound impact on my daily routines..."</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 2: AI Writing -->
+          <div class="tab-pane" id="tab-ai-writing">
+            <div class="pane-grid">
+              <div class="pane-text">
+                <h3>Instant Band Score for Task 1 & Task 2</h3>
+                <p>Submit your essays and academic reports to receive instant criteria-by-criteria scoring matching official IELTS standards.</p>
+                <div class="feature-bullets">
+                  <div class="bullet-item">
+                    <i class="fa-solid fa-list-check"></i>
+                    <div>
+                      <strong>Detailed Criteria Breakdown</strong>
+                      <span>Scores for Task Response, Coherence, Lexical Resource, and Grammar.</span>
+                    </div>
+                  </div>
+                  <div class="bullet-item">
+                    <i class="fa-solid fa-lightbulb"></i>
+                    <div>
+                      <strong>Vocabulary Suggestions</strong>
+                      <span>Replaces basic words with Band 8+ academic synonyms.</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="pane-visual glass-card">
+                <div class="writing-demo">
+                  <div class="band-overall">
+                    <span>Estimated Overall</span>
+                    <div class="big-score">7.0</div>
+                  </div>
+                  <div class="criteria-list">
+                    <div class="crit"><span>Task Achievement</span><div class="bar-fill" style="width:75%">7.5</div></div>
+                    <div class="crit"><span>Coherence & Cohesion</span><div class="bar-fill" style="width:70%">7.0</div></div>
+                    <div class="crit"><span>Lexical Resource</span><div class="bar-fill" style="width:80%">8.0</div></div>
+                    <div class="crit"><span>Grammar Accuracy</span><div class="bar-fill" style="width:65%">6.5</div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 3: Word Bank -->
+          <div class="tab-pane" id="tab-word-bank">
+            <div class="pane-grid">
+              <div class="pane-text">
+                <h3>Word Bank & Spaced Repetition</h3>
+                <p>Never memorize isolated words again. Learn words through collocations, phrasal verbs, idioms, and grammatical forms.</p>
+                <div class="feature-bullets">
+                  <div class="bullet-item">
+                    <i class="fa-solid fa-cubes"></i>
+                    <div>
+                      <strong>Word Families & Forms</strong>
+                      <span>Master Noun, Verb, Adjective, and Adverb forms simultaneously.</span>
+                    </div>
+                  </div>
+                  <div class="bullet-item">
+                    <i class="fa-solid fa-brain"></i>
+                    <div>
+                      <strong>Adaptive Review Engine</strong>
+                      <span>Spaced repetition targets your personal weak vocabulary.</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="pane-visual glass-card">
+                <div class="word-card-demo">
+                  <div class="word-head">
+                    <span class="word-main">Profound</span>
+                    <span class="word-pos">adjective /prəˈfaʊnd/</span>
+                  </div>
+                  <div class="word-def">Having or showing great knowledge, insight, or intensity.</div>
+                  <div class="collocations">
+                    <span class="colloc-tag">profound impact</span>
+                    <span class="colloc-tag">profound knowledge</span>
+                    <span class="colloc-tag">profound change</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 4: Mock Exams -->
+          <div class="tab-pane" id="tab-mock-exam">
+            <div class="pane-grid">
+              <div class="pane-text">
+                <h3>Full Mock Tests & Sectional Practice</h3>
+                <p>Simulate real test conditions under timed constraints or practice individual sections to boost specific skills.</p>
+                <div class="feature-bullets">
+                  <div class="bullet-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <div>
+                      <strong>Realistic Exam Timer</strong>
+                      <span>Build stamina for the 2 hour 45 minute full test.</span>
+                    </div>
+                  </div>
+                  <div class="bullet-item">
+                    <i class="fa-solid fa-file-invoice"></i>
+                    <div>
+                      <strong>Explanations for Every Question</strong>
+                      <span>Clear explanations immediately after finishing reading and listening sections.</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="pane-visual glass-card">
+                <div class="mock-demo-card">
+                  <div class="mock-header">
+                    <span><i class="fa-solid fa-stopwatch"></i> IELTS Reading Practice Test 4</span>
+                    <span class="time-left">58:12</span>
+                  </div>
+                  <div class="passage-preview">
+                    "The history of urban transport systems in the 19th century..."
+                  </div>
+                  <div class="question-pill">Question 4 of 40: True / False / Not Given</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive AI Band Score Estimator Demo Widget -->
+    <section id="ai-engine" class="interactive-demo-section">
+      <div class="container">
+        <div class="glass-card demo-wrapper">
+          <div class="demo-header text-center">
+            <span class="badge"><i class="fa-solid fa-wand-sparkles"></i> TRY THE INTERACTIVE DEMO</span>
+            <h2>Test the AI Feedback Engine</h2>
+            <p>Select a sample essay topic below to preview how our AI coach analyzes writing for IELTS scores.</p>
+          </div>
+
+          <div class="demo-interactive-grid">
+            <div class="sample-selector">
+              <label>Select Sample Essay Prompt:</label>
+              <select id="essay-sample-select" class="custom-select">
+                <option value="tech">Tech & Education: "Should computers replace teachers in schools?"</option>
+                <option value="env">Environment: "Who is responsible for climate change: individuals or governments?"</option>
+                <option value="work">Work-Life Balance: "Should companies offer 4-day work weeks?"</option>
+              </select>
+
+              <div class="sample-input-preview">
+                <label>Sample User Response:</label>
+                <textarea id="sample-text" readonly rows="6"></textarea>
+              </div>
+
+              <button id="btn-analyze-sample" class="btn btn-primary btn-block">
+                <i class="fa-solid fa-bolt"></i> Run AI Analysis
+              </button>
+            </div>
+
+            <div class="sample-output-box" id="sample-output">
+              <div class="placeholder-output">
+                <i class="fa-solid fa-robot placeholder-icon"></i>
+                <p>Click "Run AI Analysis" to see real-time criterion scoring and constructive feedback!</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Development Progress & Roadmap Section -->
+    <section id="roadmap" class="roadmap-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">TRANSPARENT ROADMAP</span>
+          <h2>Live Ongoing Progress</h2>
+          <p>We believe in building in public. Here is our live development status towards public launch.</p>
+        </div>
+
+        <div class="roadmap-grid">
+          <!-- Column 1: Completed -->
+          <div class="roadmap-col">
+            <div class="col-header done-header">
+              <i class="fa-solid fa-circle-check"></i>
+              <h3>Phase 1: Completed</h3>
+            </div>
+            <div class="roadmap-list">
+              <div class="roadmap-item done">
+                <span class="item-title">Enterprise Flutter Architecture</span>
+                <span class="item-desc">Modular feature-first Clean Architecture set up.</span>
+              </div>
+              <div class="roadmap-item done">
+                <span class="item-title">Backend & Storage Foundation</span>
+                <span class="item-desc">PostgreSQL database schema, Go/Django backend, Docker infrastructure.</span>
+              </div>
+              <div class="roadmap-item done">
+                <span class="item-title">Brand & Design System</span>
+                <span class="item-desc">Easy English visual branding and dark theme UI components.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2: In Progress -->
+          <div class="roadmap-col">
+            <div class="col-header active-header">
+              <i class="fa-solid fa-spinner fa-spin"></i>
+              <h3>Phase 2: In Progress</h3>
+            </div>
+            <div class="roadmap-list">
+              <div class="roadmap-item active-task">
+                <span class="item-title">AI Speaking & Writing Evaluator</span>
+                <span class="item-desc">Tuning band estimation algorithms and feedback generators.</span>
+              </div>
+              <div class="roadmap-item active-task">
+                <span class="item-title">Contextual Word Bank</span>
+                <span class="item-desc">Building collocations, idioms, and spaced repetition review engine.</span>
+              </div>
+              <div class="roadmap-item active-task">
+                <span class="item-title">Placement Test & Placement Engine</span>
+                <span class="item-desc">Diagnostic test algorithm for adaptive learning paths.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 3: Upcoming -->
+          <div class="roadmap-col">
+            <div class="col-header upcoming-header">
+              <i class="fa-solid fa-flag-checkered"></i>
+              <h3>Phase 3: Launch & Expansion</h3>
+            </div>
+            <div class="roadmap-list">
+              <div class="roadmap-item upcoming">
+                <span class="item-title">Full Mock Exam Simulation</span>
+                <span class="item-desc">Complete 4-skill timed mock tests with instant score reports.</span>
+              </div>
+              <div class="roadmap-item upcoming">
+                <span class="item-title">iOS & Android Store Launch</span>
+                <span class="item-desc">Public release on Google Play and Apple App Store.</span>
+              </div>
+              <div class="roadmap-item upcoming">
+                <span class="item-title">Multilingual Support (UZ / RU)</span>
+                <span class="item-desc">Full localization for Uzbek and Russian learners.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion Section -->
+    <section id="faq" class="faq-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">QUESTIONS & ANSWERS</span>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-accordion">
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>When will Easy English be available?</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>We are currently in active beta development. Early waitlist subscribers will receive exclusive invitation codes for early access before the public App Store & Google Play release!</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Is this app only for IELTS or can I learn general English?</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Easy English offers two distinct tracks: General Everyday English (vocabulary, conversation practice, grammar roadmaps for fun learning) and an intensive IELTS Preparation module for test takers!</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Will the app support Uzbek and Russian languages?</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Yes! Easy English is built with multi-language support including English, Uzbek, and Russian explanations for grammar and vocabulary concepts.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>How accurate is the AI Writing and Speaking evaluation?</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Our AI is trained against official IELTS scoring rubrics (Task Response, Coherence, Lexical Resource, and Grammatical Accuracy) to provide realistic band score estimates and actionable feedback to raise your score.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA & Early Access Registration Section -->
+    <section id="early-access" class="cta-section">
+      <div class="container">
+        <div class="glass-card cta-card text-center">
+          <div class="cta-badge"><i class="fa-solid fa-rocket"></i> BE THE FIRST TO TRY IT</div>
+          <h2>Join the Easy English Early Access Waitlist</h2>
+          <p>Get priority access, 1-on-1 feedback perks, and exclusive launch discounts when we go live.</p>
+
+          <form id="footer-register-form" class="cta-form">
+            <div class="cta-form-grid">
+              <input type="text" id="cta-name" placeholder="Your Name" required class="custom-input">
+              <input type="email" id="cta-email" placeholder="Your Email Address" required class="custom-input">
+              <select id="cta-goal" class="custom-input custom-select">
+                <option value="ielts">Goal: Prepare for IELTS</option>
+                <option value="general">Goal: Everyday English / Fun</option>
+                <option value="both">Goal: Both IELTS & General</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary btn-large btn-glow btn-block">
+              <i class="fa-solid fa-paper-plane"></i> Reserve My Early Access Spot
+            </button>
+          </form>
+
+          <div id="registration-feedback" class="feedback-msg hidden">
+            <i class="fa-solid fa-circle-check"></i>
+            <span>Thank you for registering! You are now on the VIP Early Access List.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <div class="brand">
+          <div class="brand-icon">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <span class="brand-name">Easy English</span>
+        </div>
+        <p>AI-powered English & IELTS Learning Platform.</p>
+        <p class="copyright">© 2026 Cordialsoft. All rights reserved.</p>
+      </div>
+
+      <div class="footer-links">
+        <div class="link-col">
+          <h4>Navigation</h4>
+          <a href="#features">Features</a>
+          <a href="#ai-engine">AI Engine</a>
+          <a href="#roadmap">Live Progress</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div class="link-col">
+          <h4>Legal & Support</h4>
+          <a href="/support" target="_blank">Support Page</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+        <div class="link-col">
+          <h4>Connect</h4>
+          <span class="domain-badge"><i class="fa-solid fa-globe"></i> easy-english.uz</span>
+          <span class="company-badge"><i class="fa-solid fa-building"></i> Cordialsoft Product</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
