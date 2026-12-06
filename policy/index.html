@@ -6,22 +6,80 @@
   <meta name="description" content="How Cordialsoft handles personal data in Easy English and on its website.">
   <title>Privacy Policy — Easy English</title>
   <link rel="canonical" href="https://easy-english.uz/policy">
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    .policy-page {
+      min-height: 100vh;
+      background: radial-gradient(ellipse at 50% 0%, #1d2545 0%, #0b0f17 46rem);
+      color: #e6ebf5;
+      font-family: system-ui, sans-serif;
+    }
+
+    .policy-page .navbar {
+      position: static;
+    }
+
+    .policy-content {
+      width: min(48rem, calc(100% - 2rem));
+      margin: clamp(2rem, 6vw, 5rem) auto;
+      padding: clamp(1.25rem, 5vw, 3.5rem);
+      border: 1px solid #353e55;
+      border-radius: 20px;
+      background: #151c2b;
+      line-height: 1.7;
+      overflow-wrap: anywhere;
+    }
+
+    .policy-content h1 {
+      color: #fff;
+      font-size: clamp(2rem, 5vw, 3rem);
+      line-height: 1.13;
+      margin-bottom: 1rem;
+    }
+
+    .policy-content h2 {
+      margin: 2rem 0 .65rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #353e55;
+      color: #fff;
+      font-size: 1.3rem;
+      line-height: 1.3;
+    }
+
+    .policy-content p + p,
+    .policy-content li + li {
+      margin-top: .85rem;
+    }
+
+    .policy-content ul {
+      padding-left: 1.25rem;
+    }
+
+    .policy-content li::marker,
+    .policy-content a {
+      color: #b7c3ff;
+    }
+
+    .policy-content a {
+      text-decoration: underline;
+      text-underline-offset: .17em;
+    }
+  </style>
 </head>
-<body>
+<body class="policy-page">
   <header class="navbar">
     <nav class="nav-container" aria-label="Main navigation">
-      <a href="/" class="brand">
+      <a href="../index.html" class="brand">
         <span class="brand-text">
           <span class="brand-name">Easy English</span>
           <span class="brand-by">by Cordialsoft</span>
         </span>
       </a>
-      <a href="/support" class="btn btn-primary">Support</a>
+      <a href="../support.html" class="btn btn-primary">Support</a>
     </nav>
   </header>
 
-  <main class="container policy-content">
+  <main class="policy-content">
     <h1>Easy English Privacy Policy</h1>
     <p>This policy explains how Cordialsoft handles information when you use the Easy English app and website.</p>
 
